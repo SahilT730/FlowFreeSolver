@@ -1,0 +1,11 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Python bytecode
+**/__pycache__/
+*.py[cod]
+
+# Local images/output (optional, if you don't want solution.png on GitHub)
+images/solution.png
