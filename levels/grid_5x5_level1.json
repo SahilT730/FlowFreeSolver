@@ -1,0 +1,10 @@
+{
+  "topology": "topologies/grid_5x5.json",
+  "endpoints": {
+    "red":    [0, 21],
+    "green":  [2, 16],
+    "blue":   [7, 22],
+    "yellow": [4, 18],
+    "orange": [9, 23]
+  }
+}

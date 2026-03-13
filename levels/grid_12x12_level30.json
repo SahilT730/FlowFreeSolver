@@ -1,0 +1,13 @@
+{
+  "name": "grid_12x12_level1",
+  "topology": "topologies/grid_12x12.json",
+  "endpoints": {
+    "cyan": [11, 65],
+    "orange": [72, 123],
+    "pink": [143, 66],
+    "blue": [67, 121],
+    "yellow": [96, 81],
+    "red": [142, 100],
+    "green": [141, 112]
+  }
+}
